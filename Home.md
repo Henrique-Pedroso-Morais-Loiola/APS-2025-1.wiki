@@ -1,2 +1,2 @@
 # Declaração do Problema
-O problema a ser resolvido é que muitas vezes as entregas acabam demorando muito, e a pessoa que pediu a entrega não sabe o motivo. Outro problema é que alguns estabelecimentos não realizam entregas, e não tem como o comprador ele pedir um entregador ir buscar essa entrega.
+Nos dias de hoje, a entrega de produtos, comida, entre outras coisas, é muito utilizada, e apreciada pela população. Apesar disso existem alguns problemas  como a demora na realização das entregas, altas taxas de entrega, e que certos estabelecimentos não realizam entrega. 
