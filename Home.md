@@ -8,5 +8,9 @@ Criar um aplicativo que permita ao usuário acompanhar o pedido em tempo real, e
 Poder visualizar em tempo real a localização do pedido;
 Poder chamar um entregador para fazer uma entrega;
 Visualizar quantos pedidos o entregador vai fazer;
+Permitir comunicação entre o entregador e o cliente;
+
+#Requisitos Não-Funcionais
+
  
 
