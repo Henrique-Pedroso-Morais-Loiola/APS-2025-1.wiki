@@ -9,8 +9,15 @@ Poder visualizar em tempo real a localização do pedido;
 Poder chamar um entregador para fazer uma entrega;
 Visualizar quantos pedidos o entregador vai fazer;
 Permitir comunicação entre o entregador e o cliente;
+Permitir que o entregador faça contrapropostas;
+Reportar entregadores e usuários;  
 
 #Requisitos Não-Funcionais
+Não permitir que um entregador aceite muitas entregas;
+Colocar um preço mínimo e máximo um preço para a entrega;
+Poder ser utilizado em celulares e desktops;
+Poder cadastrar pessoas físicas, e pessoas jurídicas de pequeno porte;
+
 
  
 
