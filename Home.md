@@ -22,6 +22,7 @@ Criar um aplicativo que permita ao usuário chamar um entregador para realizar u
 -Ter uma opção para confirmar pagamentos de forma manual;
 
 # Diagrama de caso de uso de negócio
+[Diagrama caso de uso1.drawio.pdf](https://github.com/user-attachments/files/20613632/Diagrama.caso.de.uso1.drawio.pdf)
+# Diagrama de Atividades
 [diagrama_atividades.drawio.pdf](https://github.com/user-attachments/files/20613577/diagrama_atividades.drawio.pdf)
  
-# Diagrama de Atividades
