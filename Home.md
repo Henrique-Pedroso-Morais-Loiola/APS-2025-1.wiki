@@ -5,7 +5,6 @@ Uma possível solução para esse problema é a criação de um aplicativo de en
 
 # Requisitos Funcionais
 1.Cadastro de usuários
-
 O aplicativo deve permitir o cadastro e login de clientes e entregadores.
 
 2.Solicitação de entrega
