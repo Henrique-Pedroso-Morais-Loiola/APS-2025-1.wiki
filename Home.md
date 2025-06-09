@@ -4,19 +4,43 @@ Nos dias de hoje, a entrega de produtos é muito comum, sendo que a maioria dos 
 Uma possível solução para esse problema é a criação de um aplicativo de entregas acessível, voltada especialmente para atender zonas rurais e pequenas cidades. A proposta deve permitir ao usuário chamar um entregador para realizar uma entrega em zonas rurais ou cidades muito pequenas, reduzindo custos e ampliando o alcance do serviço. A tecnologia seria simples e adaptada à realidade dessas regiões. Com isso, pessoas que não tem acesso às entregas,passariam a ter.
 
 # Requisitos Funcionais
--Visualizar em tempo real a localização do pedido
--Permitir comunicação entre o entregador e o cliente;
--Permitir negociação do valor da entrega entre entregador e o cliente;
--Reportar entregadores e clientes;
--Poder cadastrar usuários e entregadores;
--Permitir agendamento da entrega;
--Histórico de Pedidos do cliente;
--Notificar a situação da entrega;
--Permitir o pagamento por cartão de crédito ou débito, pix, dinheiro.  
+RF01 – Cadastro de usuários
+O aplicativo deve permitir o cadastro e login de clientes e entregadores com seus dados básicos.
+
+RF02 – Solicitação de entrega
+O cliente deve poder solicitar uma entrega, informando local de retirada, local de entrega e descrição do item.
+
+RF03 – Aceite de entrega pelo entregador
+O entregador deve poder aceitar ou recusar uma solicitação de entrega.
+
+RF04 – Rastreamento e acompanhamento da entrega
+O cliente deve acompanhar o andamento da entrega em tempo real, sempre que possível.
+
+RF05 – Histórico e status de entregas
+O sistema deve manter um histórico com o status das entregas realizadas por cada usuário.
+
+RF06 – Avaliação de serviços
+Após a entrega, cliente e entregador devem poder avaliar a experiência.
+
+RF07 – Comunicação entre cliente e entregador
+O aplicativo deve permitir a troca de mensagens ou contato direto entre as partes envolvidas.  
 
 # Requisitos Não-Funcionais
--Poder ser utilizado em celulares e desktops;
--Deve ser compatível com aparelhos e sistemas operacionais mais antigos;
--Deve funcionar em locais com sinal fraco de internet;
--Ter uma opção para confirmar pagamentos de forma manual;
+RNF01 – Simplicidade e usabilidade
+A interface do aplicativo deve ser fácil de usar, especialmente para usuários com pouca familiaridade com tecnologia.
+
+RNF02 – Baixo consumo de dados e desempenho otimizado
+O aplicativo deve funcionar bem em conexões lentas e em dispositivos com recursos limitados.
+
+RNF03 – Funcionalidade offline parcial
+O sistema deve permitir o uso de funcionalidades básicas mesmo com conexão instável, armazenando dados localmente temporariamente.
+
+RNF04 – Segurança e privacidade de dados
+As informações dos usuários devem ser protegidas por autenticação segura e criptografia de dados sensíveis.
+
+RNF05 – Compatibilidade com Android
+O aplicativo deve ser desenvolvido inicialmente para dispositivos Android, dado seu uso mais comum em áreas de menor acesso tecnológico.
+
+RNF06 – Escalabilidade regional
+A solução deve permitir expansão para novas regiões e cidades, conforme o crescimento da base de usuários.
  
