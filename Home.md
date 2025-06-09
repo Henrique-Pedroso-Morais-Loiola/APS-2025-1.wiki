@@ -4,7 +4,7 @@ Nos dias de hoje, a entrega de produtos é muito comum, sendo que a maioria dos 
 Para solucionar esse problema, a solução seria criar um aplicativo que permita ao usuário chamar um entregador para realizar uma entrega em zonas rurais ou cidades muito pequenas. 
 
 # Requisitos Funcionais
--Visualizar em tempo real a localização do pedido;
+-Visualizar em tempo real a localização do pedido
 -Permitir comunicação entre o entregador e o cliente;
 -Permitir negociação do valor da entrega entre entregador e o cliente;
 -Reportar entregadores e clientes;
