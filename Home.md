@@ -4,8 +4,8 @@ Nos dias de hoje, a entrega de produtos é muito comum, sendo que a maioria dos 
 Uma possível solução para esse problema é a criação de um aplicativo de entregas acessível, voltada especialmente para atender zonas rurais e pequenas cidades. A proposta deve permitir ao usuário chamar um entregador para realizar uma entrega em zonas rurais ou cidades muito pequenas, reduzindo custos e ampliando o alcance do serviço. A tecnologia seria simples e adaptada à realidade dessas regiões. Com isso, pessoas que não tem acesso às entregas,passariam a ter.
 
 # Requisitos Funcionais
-1.Cadastro de usuários
-     O aplicativo deve permitir o cadastro e login de clientes e entregadores.
+1.Cadastro de usuários<br>
+O aplicativo deve permitir o cadastro e login de clientes e entregadores.
 
 2.Solicitação de entrega
 
