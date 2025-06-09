@@ -1,8 +1,7 @@
 # Declaração do Problema
-Nos dias de hoje, a entrega de produtos, comida, entre outras coisas, é muito utilizada, e apreciada pela população. Apesar disso existem alguns estabelecimentos que não realizam entregas, ou se realizam, não fazem em determinadas localidades. 
-
+Nos dias de hoje, a entrega de produtos é muito comum, sendo que a maioria dos estabelecimentos realizam esse serviço,que também  e bastante utilizado pela população. Entretanto nem todas as pessoas conseguem usufruir dos serviços de entrega,por vários motivos como, altas taxas para entrega, dificuldade para chegar ao endereço do cliente, e por não interessar,ou fazer diferença para as empresar não realizar a entrega. Isso afeta principalmente que mora em zonas rurais e cidades muito pequenas. 
 # Declaração de solução
-Criar um aplicativo que permita ao usuário chamar um entregador para realizar uma entrega em áreas distantes ou remotas.
+Para solucionar esse problema, a solução seria criar um aplicativo que permita ao usuário chamar um entregador para realizar uma entrega em zonas rurais ou cidades muito pequenas. 
 
 # Requisitos Funcionais
 -Visualizar em tempo real a localização do pedido;
@@ -20,9 +19,4 @@ Criar um aplicativo que permita ao usuário chamar um entregador para realizar u
 -Deve ser compatível com aparelhos e sistemas operacionais mais antigos;
 -Deve funcionar em locais com sinal fraco de internet;
 -Ter uma opção para confirmar pagamentos de forma manual;
-
-# Diagrama de caso de uso de negócio
-[Diagrama caso de uso1.drawio.pdf](https://github.com/user-attachments/files/20613632/Diagrama.caso.de.uso1.drawio.pdf)
-# Diagrama de Atividades
-[diagrama_atividades.drawio.pdf](https://github.com/user-attachments/files/20613577/diagrama_atividades.drawio.pdf)
  
