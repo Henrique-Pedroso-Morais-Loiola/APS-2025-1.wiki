@@ -17,6 +17,7 @@ O entregador deve poder aceitar ou recusar uma entrega.
 O cliente deve acompanhar o andamento da entrega em tempo real.
 
 5.Histórico e status de entregas
+
 O sistema deve manter um histórico com o status das entregas realizadas por cada usuário.
 
 6.Avaliação de serviços
