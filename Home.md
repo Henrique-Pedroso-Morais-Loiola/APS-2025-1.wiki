@@ -5,15 +5,19 @@ Uma possível solução para esse problema é a criação de um aplicativo de en
 
 # Requisitos Funcionais
 1.Cadastro de usuários
+
 O aplicativo deve permitir o cadastro e login de clientes e entregadores.
 
 2.Solicitação de entrega
+
 O cliente deve poder solicitar uma entrega, informando local de retirada, local de entrega e descrição do item.
 
 3.Aceite de entrega pelo entregador
+
 O entregador deve poder aceitar ou recusar uma entrega.
 
 4.Rastreamento e acompanhamento da entrega
+
 O cliente deve acompanhar o andamento da entrega em tempo real.
 
 5.Histórico e status de entregas
@@ -21,28 +25,36 @@ O cliente deve acompanhar o andamento da entrega em tempo real.
 O sistema deve manter um histórico com o status das entregas realizadas por cada usuário.
 
 6.Avaliação de serviços
+
 Após a entrega, cliente e entregador devem poder avaliar a experiência.
 
 7.Comunicação entre cliente e entregador
+
 O aplicativo deve permitir a troca de mensagens ou contato direto entre as partes envolvidas.  
 
 # Requisitos Não-Funcionais
 1.Simplicidade e usabilidade
+
 A interface do aplicativo deve ser fácil de usar, especialmente para usuários com pouco acostumados com tecnologia.
 
 2.Baixo consumo de dados e desempenho otimizado
+
 O aplicativo deve funcionar bem em conexões lentas e em dispositivos limitados.
 
 3.Funcionalidade offline parcial
+
 O sistema deve permitir o uso de funcionalidades básicas mesmo com conexão instável.
 
 4.Segurança e privacidade de dados
+
 As informações dos usuários devem ser protegidas.
 
 5.Compatibilidade com Android
+
 O aplicativo deve ser desenvolvido inicialmente para dispositivos Android, dado seu uso mais comum em áreas de menor acesso tecnológico.
 
 6.Escalabilidade 
+
 A solução deve permitir expansão para novas regiões e cidades.
 
 # Histórias de usuário
