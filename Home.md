@@ -7,53 +7,41 @@ Uma possível solução para esse problema é a criação de um aplicativo de en
 1.Cadastro de usuários<br>
 O aplicativo deve permitir o cadastro e login de clientes e entregadores.
 
-2.Solicitação de entrega
-
+2.Solicitação de entrega<br>
 O cliente deve poder solicitar uma entrega, informando local de retirada, local de entrega e descrição do item.
 
-3.Aceite de entrega pelo entregador
-
+3.Aceite de entrega pelo entregador<br>
 O entregador deve poder aceitar ou recusar uma entrega.
 
-4.Rastreamento e acompanhamento da entrega
-
+4.Rastreamento e acompanhamento da entrega<br>
 O cliente deve acompanhar o andamento da entrega em tempo real.
 
-5.Histórico e status de entregas
-
+5.Histórico e status de entregas<br>
 O sistema deve manter um histórico com o status das entregas realizadas por cada usuário.
 
-6.Avaliação de serviços
-
+6.Avaliação de serviços<br>
 Após a entrega, cliente e entregador devem poder avaliar a experiência.
 
-7.Comunicação entre cliente e entregador
-
+7.Comunicação entre cliente e entregador<br>
 O aplicativo deve permitir a troca de mensagens ou contato direto entre as partes envolvidas.  
 
 # Requisitos Não-Funcionais
-1.Simplicidade e usabilidade
-
+1.Simplicidade e usabilidade<br>
 A interface do aplicativo deve ser fácil de usar, especialmente para usuários com pouco acostumados com tecnologia.
 
-2.Baixo consumo de dados e desempenho otimizado
-
+2.Baixo consumo de dados e desempenho otimizado<br>
 O aplicativo deve funcionar bem em conexões lentas e em dispositivos limitados.
 
-3.Funcionalidade offline parcial
-
+3.Funcionalidade offline parcial<br>
 O sistema deve permitir o uso de funcionalidades básicas mesmo com conexão instável.
 
-4.Segurança e privacidade de dados
-
+4.Segurança e privacidade de dados<br>
 As informações dos usuários devem ser protegidas.
 
-5.Compatibilidade com Android
-
+5.Compatibilidade com Android<br>
 O aplicativo deve ser desenvolvido inicialmente para dispositivos Android, dado seu uso mais comum em áreas de menor acesso tecnológico.
 
-6.Escalabilidade 
-
+6.Escalabilidade<br>
 A solução deve permitir expansão para novas regiões e cidades.
 
 # Histórias de usuário
