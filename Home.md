@@ -43,4 +43,69 @@ O aplicativo deve ser desenvolvido inicialmente para dispositivos Android, dado 
 
 RNF06 – Escalabilidade regional
 A solução deve permitir expansão para novas regiões e cidades, conforme o crescimento da base de usuários.
+
+# Histórias de usuário
+Cadastro e Login
+Como um cliente,
+quero me cadastrar e fazer login no aplicativo,
+para que eu possa acessar o sistema e solicitar entregas.
+
+Solicitação de Entrega
+Como um cliente,
+quero informar o local de retirada e entrega, além de dados do item,
+para que eu possa solicitar uma entrega de forma clara e rápida.
+
+Visualização de Entregadores Disponíveis
+Como um cliente,
+quero ver entregadores disponíveis,
+para escolher ou aguardar alguém para aceitar meu pedido.
+
+Acompanhamento da Entrega
+Como um cliente,
+quero acompanhar em tempo real o status e a localização do entregador,
+para saber quando meu produto será entregue.
+
+Histórico de Entregas
+Como um cliente,
+quero acessar um histórico das entregas realizadas,
+para consultar pedidos antigos e acompanhar entregas pendentes.
+
+Avaliação do Serviço
+Como um cliente,
+quero avaliar o entregador após cada entrega,
+para contribuir com a reputação do serviço e ajudar outros usuários.
+
+Comunicação com o Entregador
+Como um cliente,
+quero poder enviar mensagens ou ligar para o entregador,
+para esclarecer dúvidas ou combinar detalhes da entrega.
+
+🚴‍♂️ Histórias de Usuário – Entregador
+Cadastro e Login
+Como um entregador,
+quero me cadastrar e fazer login no aplicativo,
+para que eu possa começar a aceitar entregas.
+
+Recebimento de Solicitações
+Como um entregador,
+quero receber notificações de novas solicitações de entrega,
+para que eu possa decidir se quero aceitar ou não.
+
+Aceitar ou Recusar Entregas
+Como um entregador,
+quero poder aceitar ou recusar uma entrega,
+para manter o controle do meu tempo e capacidade de atendimento.
+
+Histórico de Entregas Realizadas
+Como um entregador,
+quero consultar o histórico das entregas que fiz,
+para organizar meu trabalho e acompanhar meus ganhos.
+
+
+Comunicação com o Cliente
+Como um entregador,
+quero poder entrar em contato com o cliente pelo app,
+para resolver dúvidas ou informar sobre atrasos e imprevistos.
+
+
  
