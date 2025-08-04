@@ -94,3 +94,7 @@ para organizar meu trabalho e acompanhar meus ganhos.
 Como um entregador,
 quero poder entrar em contato com o cliente pelo app,
 para resolver dúvidas ou informar sobre atrasos e imprevistos.
+
+#Diagrama de Classe
+
+<img width="1164" height="885" alt="Diagrama_aps_revisado" src="https://github.com/user-attachments/assets/b7840ed1-cda6-4b84-b7d6-70613fd5fe8f" />
